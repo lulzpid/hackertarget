@@ -1,0 +1,6 @@
+node_modules/
+test/
+.editorconfig
+vitest.config.ts
+tsconfig.json
+.env
